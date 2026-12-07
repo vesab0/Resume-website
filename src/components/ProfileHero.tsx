@@ -70,9 +70,13 @@ export default function ProfileHero() {
             Vesa Basha
           </h1>
 
-          <h2 className="mb-7 text-[34px] leading-tight tracking-[0.06em] text-white md:text-[56px]">
-            Backend Developer | Prishtina, Kosova
+          <h2 className="mb-3 text-[34px] leading-tight tracking-[0.06em] text-white md:text-[56px]">
+            Software Engineer | Prishtina, Kosova
           </h2>
+
+          <p className="mb-7 text-lg tracking-[0.06em] text-zinc-300 md:text-2xl">
+            Backend &amp; Applied AI
+          </p>
 
           <h6 className="text-[9px] font-normal tracking-[0.06em] text-white/90 md:text-[12px] flex flex-wrap md:flex-nowrap items-center justify-center gap-x-2 gap-y-1">
             <CopyText text="vesa.basha1@gmail.com" />

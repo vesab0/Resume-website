@@ -34,7 +34,7 @@ export type ProfileSection = {
   projectCards?: ProjectCard[]
 }
 
-export const sectionNavItems = ['Home', 'Tech Stack', 'Experience', 'Education', 'Projects', 'Technical Focus', 'Extracurricular'] as const
+export const sectionNavItems = ['Home', 'Tech Stack', 'About Me', 'Experience', 'Education', 'Projects', 'Extracurricular'] as const
 
 export const badgeGroups: BadgeGroup[] = [
   {
@@ -45,6 +45,10 @@ export const badgeGroups: BadgeGroup[] = [
         logo: 'python',
       },
       {
+        name: 'SQL',
+        logo: 'mysql',
+      },
+      {
         name: 'JavaScript',
         logo: 'javascript',
       },
@@ -52,14 +56,10 @@ export const badgeGroups: BadgeGroup[] = [
         name: 'TypeScript',
         logo: 'typescript',
       },
-      {
-        name: 'SQL',
-        logo: 'mysql',
-      },
     ],
   },
   {
-    title: 'Frameworks',
+    title: 'Backend',
     badges: [
       {
         name: 'FastAPI',
@@ -70,21 +70,13 @@ export const badgeGroups: BadgeGroup[] = [
         logo: 'django',
       },
       {
-        name: 'Next.js',
-        logo: 'nextdotjs',
-      },
-      {
         name: 'Node.js',
         logo: 'nodedotjs',
       },
-      {
-        name: 'React',
-        logo: 'react',
-      },
-      {
-        name: 'Tailwind CSS',
-        logo: 'tailwindcss',
-      },
+      { name: 'REST API Design' },
+      { name: 'Authentication' },
+      { name: 'Background Jobs' },
+      { name: 'Caching' },
     ],
   },
   {
@@ -98,6 +90,15 @@ export const badgeGroups: BadgeGroup[] = [
         name: 'Redis',
         logo: 'redis',
       },
+      { name: 'Schema Design' },
+    ],
+  },
+  {
+    title: 'Frontend',
+    badges: [
+      { name: 'React', logo: 'react' },
+      { name: 'Next.js', logo: 'nextdotjs' },
+      { name: 'Tailwind CSS', logo: 'tailwindcss' },
     ],
   },
   {
@@ -107,6 +108,7 @@ export const badgeGroups: BadgeGroup[] = [
         name: 'Docker',
         logo: 'docker',
       },
+      { name: 'CI/CD', logo: 'githubactions' },
       {
         name: 'Git',
         logo: 'git',
@@ -133,33 +135,40 @@ export const badgeGroups: BadgeGroup[] = [
 
 export const profileSections: ProfileSection[] = [
   {
+    title: 'About Me',
+    kind: 'text',
+    body: 'Python backend engineer with 17 months of production experience building FastAPI, Django, and PostgreSQL systems, including LLM-powered features such as RAG over patient records and AI candidate scoring. CS student at UBT specializing in AI and Machine Learning (graduating 2027). Contributing member of FLOSSK and organizer of local game jams and tech events.',
+    items: [],
+  },
+  {
     title: 'Experience',
     kind: 'timeline',
     items: [
       {
         title: 'Asaasin AI',
-        subtitle: 'Backend Developer',
-        date: 'April 2025 – Present',
+        subtitle: 'Software Engineer (Backend)',
+        date: 'April 2025 – September 2026',
         location: 'Prishtina, Kosova',
         logo: '/logo-asaasin.png',
         logoClassName:
           'h-9 w-9 object-contain grayscale [filter:brightness(0)_invert(1)] opacity-90',
         details: [
-          'Built a production RAG system over 10+ years of patient records using OpenAI and pgvector, exposing structured medical data and X-ray model outputs through REST APIs for multi-role dashboards and external integrations.',
-          'Designed a Redis-backed caching and background job system for a Meta Ads analytics platform, enabling pre-synced metrics and near-instant dashboard load times.',
-          'Developed backend services for an AI hiring platform including resume scoring, candidate matching, and real-time video transcription using Whisper-based pipelines.',
-          'Owned backend architecture across multiple systems, including FastAPI/Django/Node.js services, Dockerized deployments, CI/CD pipelines, and shared internal infrastructure used across the entire engineering team.',
+          'Built a production RAG system over 10+ years of patient records using OpenAI, pgvector, and PostgreSQL, structuring sensitive medical data and X-ray model outputs for delivery through REST APIs.',
+          'Built and maintained backend services in FastAPI, Django, and Node.js with PostgreSQL schemas powering multi-role dashboards and external integrations.',
+          'Developed backend services for an AI hiring platform integrating resume scoring, candidate matching, and real-time video transcription with Whisper-based pipelines.',
+          'Designed a Redis-backed caching and background job pipeline for a Meta Ads analytics platform, pre-syncing metrics for near-instant dashboard load times.',
+          'Owned architecture across multiple systems, including Dockerized deployments, CI/CD pipelines, and shared infrastructure used by the whole engineering team.',
         ],
       },
       {
         title: 'JCoders Academy',
-        subtitle: 'Programming Instructor',
+        subtitle: 'Assistant Programming Instructor',
         date: 'February 2024 – September 2024',
         location: 'Prishtina, Kosova',
         logo: '/logo-jcoders.png',
         logoClassName:
           'h-9 w-9 object-contain grayscale contrast-200 [filter:grayscale(1)_invert(1)] mix-blend-lighten',
-        details: ['Taught web development and Python to kids and high school students.'],
+        details: ['Assisted lead instructors in teaching web development and Python to kids and high school students.'],
       },
     ],
   },
@@ -169,7 +178,7 @@ export const profileSections: ProfileSection[] = [
     items: [
       {
         title: 'UBT - University for Business and Technology',
-        subtitle: 'Bachelor of Science in Computer Science and Engineering - GPA: 8.5/10',
+        subtitle: 'Bachelor of Science in Computer Science and Engineering – Specialization: AI and Machine Learning',
         date: '2024 – 2027 (Expected)',
         location: 'Prishtina, Kosova',
         logo: '/logo-ubt.png',
@@ -184,52 +193,37 @@ export const profileSections: ProfileSection[] = [
     items: [],
     projectCards: [
       {
-        title: 'Insignia',
-        href: 'https://insignia-ruby.vercel.app/',
-        image: '/project-insignia.png',
-        description:
-          'AI-powered code review platform that scores every merged PR by role and seniority, with custom rules per org.',
-        badges: [
-          { name: 'GitHub Actions', logo: 'githubactions' },
-          { name: 'PostgreSQL', logo: 'postgresql' },
-          { name: 'Docker', logo: 'docker' },
-          { name: 'FastAPI', logo: 'fastapi' },
-          { name: 'React', logo: 'react' },
-        ],
-      },
-      {
         title: 'Twin Peaks Cinema',
-        href: 'https://github.com/vesab0/Movie-recommendation-system',
+        href: 'https://github.com/vesab0/Cinema-management',
         image: '/project-twin-peaks.png',
         description:
-          'Full-stack cinema platform with a hybrid recommendation engine — KNN, collaborative filtering, and auto-email when a new movie matches your taste.',
+          'Full-stack cinema platform with payments and a from-scratch recommendation API that emails you when a new movie matches your taste.',
         badges: [
-          { name: 'FastAPI', logo: 'fastapi' },
-          { name: '.NET', logo: 'dotnet' },
           { name: 'React', logo: 'react' },
+          { name: '.NET', logo: 'dotnet' },
+          { name: 'FastAPI', logo: 'fastapi' },
+          { name: 'Stripe', logo: 'stripe' },
+          { name: 'SendGrid' },
+          { name: 'S3' },
+          { name: 'Google Auth', logo: 'google' },
           { name: 'Docker', logo: 'docker' },
           { name: 'MySQL', logo: 'mysql' },
         ],
       },
-    ],
-  },
-  {
-    title: 'Technical Focus',
-    kind: 'timeline',
-    items: [
       {
-        title: 'AI-native builder',
-        details: ['RAG, vector search, prompt engineering, and production LLM integrations.'],
-      },
-      {
-        title: 'AI-assisted development workflows',
-        details: [
-          'Proficient with LLMs, agentic tooling, prompt engineering, code generation, debugging, automation, context orchestration, and rapid prototyping across modern AI platforms.',
+        title: 'Insignia',
+        href: 'https://insignia-ruby.vercel.app/',
+        image: '/project-insignia.png',
+        description:
+          'Code review platform that uses an LLM to score every merged PR by author role and seniority, with custom rules per org.',
+        badges: [
+          { name: 'GitHub Webhooks', logo: 'github' },
+          { name: 'OpenAI' },
+          { name: 'React', logo: 'react' },
+          { name: 'FastAPI', logo: 'fastapi' },
+          { name: 'PostgreSQL', logo: 'postgresql' },
+          { name: 'Docker', logo: 'docker' },
         ],
-      },
-      {
-        title: 'Fast adapter',
-        details: ['Rapidly adapt to new languages, frameworks, and tools through hands-on implementation and shipped projects.'],
       },
     ],
   },
@@ -239,28 +233,15 @@ export const profileSections: ProfileSection[] = [
     items: [
       {
         title: 'FLOSSK – Free Libre Open Source Software Kosovo',
-        subtitle: 'Member',
+        subtitle: 'Contributing Member',
         date: 'February 2026 – Present',
         logo: '/logo-flossk.png',
         logoClassName:
           'h-9 w-9 object-contain [filter:grayscale(1)_invert(1)_contrast(180%)] mix-blend-screen opacity-90',
-        details: ["Active member of Kosovo's open source software community."],
-      },
-      {
-        title: 'Hackathons & Game Jams',
-        subtitle: 'Participant',
-        logo: '/gear-icon-template-flat-design-illustration-eps-10-free-vector.jpg',
-        logoClassName:
-          'h-9 w-9 object-contain [filter:grayscale(1)_invert(1)_contrast(180%)] mix-blend-screen opacity-90',
-        details: ['Regular participant in local and international hackathons and game jams.'],
-      },
-      {
-        title: 'High School Programming Team',
-        subtitle: 'Lead',
-        logo: '/samia.png',
-        logoClassName:
-          'h-9 w-9 object-contain [filter:grayscale(1)_invert(1)_contrast(180%)] mix-blend-screen opacity-90',
-        details: ["Led the school programming team, taught peers"],
+        details: [
+          "Lead of Spindown Games, FLOSSK's open source game development branch, building games and growing a local developer community.",
+          'Volunteer lead and organizing team member at Software Freedom Kosova.',
+        ],
       },
     ],
   },

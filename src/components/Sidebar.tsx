@@ -27,12 +27,6 @@ export default function Sidebar({ mobileOpen = false, onClose }: SidebarProps) {
               #     Projects
             </Link>
             <Link
-              to="/exploring"
-              className="whitespace-nowrap rounded-md px-2 py-2 hover:text-zinc-500/80 transition-colors"
-            >
-              #     Exploring
-            </Link>
-            <Link
               to="/hobbies"
               className="whitespace-nowrap rounded-md px-2 py-2 hover:text-zinc-500/80 transition-colors"
             >
@@ -63,9 +57,6 @@ export default function Sidebar({ mobileOpen = false, onClose }: SidebarProps) {
         <nav className="flex flex-col gap-2 text-zinc-100">
           <Link to="/" className="rounded-md px-2 py-2 hover:text-zinc-500/80 transition-colors">
             Home
-          </Link>
-          <Link to="/exploring" className="rounded-md px-2 py-2 hover:text-zinc-500/80 transition-colors">
-            Exploring
           </Link>
           <Link to="/hobbies" className="rounded-md px-2 py-2 hover:text-zinc-500/80 transition-colors">
             Hobbies

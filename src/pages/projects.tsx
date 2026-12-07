@@ -21,38 +21,52 @@ type SmallProject = {
 
 const featuredProjects: FeaturedProject[] = [
   {
+    title: 'Twin Peaks Cinema',
+    href: 'https://github.com/vesab0/Cinema-management',
+    image: '/project-twin-peaks.png',
+    description: 'Full-stack cinema management platform',
+    longDescription:
+      'Full-stack cinema platform with Stripe payments, SendGrid email, S3 file storage, and Google sign-in. A standalone recommendation API built from scratch combines KNN, collaborative and content-based filtering, Reciprocal Rank Fusion, and KMeans clustering, and emails users when a new movie matches their taste.',
+    badges: [
+      { name: 'React', logo: 'react' },
+      { name: '.NET', logo: 'dotnet' },
+      { name: 'FastAPI', logo: 'fastapi' },
+      { name: 'Stripe', logo: 'stripe' },
+      { name: 'SendGrid' },
+      { name: 'S3' },
+      { name: 'Google Auth', logo: 'google' },
+      { name: 'Docker', logo: 'docker' },
+      { name: 'MySQL', logo: 'mysql' },
+    ],
+  },
+  {
     title: 'Insignia',
     href: 'https://insignia-ruby.vercel.app/',
     image: '/project-insignia.png',
     description: 'Code review intelligence platform',
     longDescription:
-      'Scores every merged PR using AI, weighted by role and seniority. Supports custom rules per organization and tracks developer performance across objective, subjective, and consistency dimensions. Built to give engineering teams a data-driven view of code quality over time.',
+      'Triggered by GitHub webhooks, it uses an LLM to score every merged PR by author role and seniority. Supports custom rules per organization and tracks developer performance across objective, subjective, and consistency dimensions. Built to give engineering teams a data-driven view of code quality over time.',
     badges: [
-      { name: 'GitHub Actions', logo: 'githubactions' },
+      { name: 'GitHub Webhooks', logo: 'github' },
+      { name: 'OpenAI' },
+      { name: 'React', logo: 'react' },
+      { name: 'FastAPI', logo: 'fastapi' },
       { name: 'PostgreSQL', logo: 'postgresql' },
       { name: 'Docker', logo: 'docker' },
-      { name: 'FastAPI', logo: 'fastapi' },
-      { name: 'React', logo: 'react' },
-    ],
-  },
-  {
-    title: 'Twin Peaks Cinema',
-    href: 'https://github.com/vesab0/Movie-recommendation-system',
-    image: '/project-twin-peaks.png',
-    description: 'Full-stack cinema management platform',
-    longDescription:
-      'Full-stack cinema management platform with a hybrid movie recommendation engine built from scratch using KNN, collaborative and content-based filtering, RRF for multi-movie queries, and KMeans for search optimization. Automatically emails users when a new movie matches their taste profile via a standalone recommendation API.',
-    badges: [
-      { name: 'FastAPI', logo: 'fastapi' },
-      { name: '.NET', logo: 'dotnet' },
-      { name: 'React', logo: 'react' },
-      { name: 'Docker', logo: 'docker' },
-      { name: 'MySQL', logo: 'mysql' },
     ],
   },
 ]
 
 const smallProjects: SmallProject[] = [
+  {
+    title: 'Movie Recommendation API',
+    href: 'https://github.com/vesab0/Movie-recommendation-system',
+    description: 'The recommendation engine behind Twin Peaks Cinema',
+    badges: [
+      { name: 'Python', logo: 'python' },
+      { name: 'FastAPI', logo: 'fastapi' },
+    ],
+  },
   {
     title: 'Resume Website',
     href: 'https://github.com/vesab0/Resume-website',
